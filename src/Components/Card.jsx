@@ -20,7 +20,7 @@ export default function ImgMediaCard() {
         image={ProductImage}
         alt="Product Image"
         sx={{
-          height: { xs: 280, sm: 350, md: 450 },
+          height: { xs: 480, sm: 350, md: 450 },
           objectFit: "cover",
         }}
       />

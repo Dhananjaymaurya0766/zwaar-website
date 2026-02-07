@@ -20,14 +20,13 @@ const Text = () => {
     <div>
       {/* HERO SECTION */}
       <div style={styles.box(isMobile)}>
+        <div style={styles.imageBox(isMobile)}>
+          <img src={ZwaarImage4} alt="Zwaar Logo" style={styles.image} />
+        </div>
         <div style={styles.text}>
           {heroText.map((line, index) => (
             <h1 key={index}>{line}</h1>
           ))}
-        </div>
-
-        <div style={styles.imageBox(isMobile)}>
-          <img src={ZwaarImage4} alt="Zwaar Logo" style={styles.image} />
         </div>
       </div>
 
